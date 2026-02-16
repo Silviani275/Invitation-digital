@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wedding Invitation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Hubungkan CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+  <script>
+  function createFlower() {
+    const flower = document.createElement("div");
+    flower.innerHTML = "🌸";
+    flower.style.position = "fixed";
+    flower.style.top = "-10px";
+    flower.style.left = Math.random() * window.innerWidth + "px";
+    flower.style.fontSize = Math.random() * 20 + 15 + "px";
+    flower.style.opacity = Math.random();
+    flower.style.animation = "fall 8s linear forwards";
+
+    document.body.appendChild(flower);
+
+    setTimeout(() => {
+      flower.remove();
+    }, 8000);
+  }
+
+  setInterval(createFlower, 500);
+</script>
+
+<body>
+
+  <div class="opening">
+    <img src="assets/foto.jpg" class="foto">
+    <h1 class="nama">Kim Seon-ho & Go Youn-jung</h1>
+    <p class="tanggal">Save The Date</p>
+    <button onclick="bukaUndangan()">Buka Undangan</button>
+  </div>
+
+  <div class="isi" id="isi">
+    <h2>Assalamu’alaikum Warahmatullahi Wabarakatuh</h2>
+
+    <p>Dengan memohon rahmat dan ridho Allah Subhanahu Wa Ta’ala, kami bermaksud menyelenggarakan pernikahan putra-putri kami:
+    </p>
+
+    <br>
+
+    <h1 class="nama">Kim Seon-ho</h1>
+    <p>Putra dari Bapak .... & Ibu ....</p>
+
+    <br>
+
+    <h1 class="nama">&</h1>
+
+    <h1 class="nama">Go Youn-jung</h1>
+    <p>Putri dari Bapak .... & Ibu ....</p>
+
+    <br><br>
+
+    <p>Yang insyaAllah akan dilaksanakan pada:
+    </p>
+
+    <div class="countdown-container">
+
+    <div class="time-box">
+    <span id="days">00</span>
+    <p>Hari</p>
+    </div>
+
+    <div class="time-box">
+    <span id="hours">00</span>
+    <p>Jam</p>
+    </div>
+
+    <div class="time-box">
+    <span id="minutes">00</span>
+    <p>Menit</p>
+    </div>
+
+    <div class="time-box">
+    <span id="seconds">00</span>
+    <p>Detik</p>
+    </div>
+
+    </div>
+
+
+    <hr style="margin:40px 0; width:60%;">
+
+    <h3>Akad Nikah</h3>
+    <p>Minggu, 20 Desember 2026</p>
+    <p>Pukul 09.00 WIB</p>
+    <p>Grand Ballroom Jakarta</p>
+    <h3>Lokasi Acara</h3>
+
+    <div class="map-container">
+    <iframe 
+    src="https://www.google.com/maps?q=Grand%20Ballroom%20Jakarta&output=embed"
+    width="100%" 
+    height="300" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy">
+    </iframe>
+    </div>
+
+    <br>
+
+    <a href="https://www.google.com/maps?q=Grand%20Ballroom%20Jakarta" target="_blank">
+    <button>Lihat di Google Maps</button>
+    </a>
+
+
+    <br>
+
+    <h3>Resepsi</h3>
+    <p>Minggu, 20 Desember 2026</p>
+    <p>Pukul 11.00 – 14.00 WIB</p>
+    <p>Grand Ballroom Jakarta</p>
+
+    <hr style="margin:40px 0; width:60%;">
+
+    <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.
+    </p>
+
+    <br>
+
+    <p>Atas kehadiran dan doa restunya, kami ucapkan terima kasih.
+    </p>
+
+    <br>
+
+    <h3>Wassalamu’alaikum Warahmatullahi Wabarakatuh</h3>
+
+    <hr style="margin: 40px 0; width: 60%;">
+
+    <p style="font-style:italic;">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang."
+    </p>
+
+    <p><strong>QS. Ar-Rum: 21</strong></p>
+
+    <hr style="margin:50px 0; width:60%;">
+
+    <h2>Our Story</h2>
+
+    <h3>Pertemuan Pertama</h3>
+    <p>Kami dipertemukan dalam sebuah kesempatan yang tidak terduga, yang kemudian menjadi awal dari perjalanan panjang kami.
+    </p>
+
+    <hr style="margin:50px 0; width:60%;">
+
+    <h2>Gallery</h2>
+
+    <h2 class="fade-in">Our Story</h2>
+    <img src="assets/foto1.jpg">
+    <img src="assets/foto2.jpg">
+    <img src="assets/foto3.jpg">
+
+    <h3>Lamaran</h3>
+    <p>Dengan niat yang baik dan restu keluarga, kami memutuskan untuk melangkah ke jenjang yang lebih serius.
+    </p>
+
+    <h3>Menuju Pernikahan</h3>
+    <p>Atas izin Allah SWT dan doa orang-orang terkasih, kami akan memulai babak baru kehidupan bersama.
+    </p>
+
+    <hr style="margin:50px 0; width:60%;">
+
+    <h2 class="fade-in">Kconfirmasi Kehadiran</h2>
+
+    <input type="text" id="namaRSVP" placeholder="Nama Anda"><br><br>
+    <select id="kehadiran">
+    <option>Hadir</option>
+    <option>Tidak Hadir</option>
+    </select><br><br>
+
+    <button onclick="kirimRSVP()">Kirim Konfirmasi</button>
+
+    <hr style="margin:50px 0; width:60%;">
+
+    <h2 class="fade-in">Wedding Gift</h2>
+
+    <p>Bagi Bapak/Ibu/Saudara/i yang ingin memberikan tanda kasih, dapat melalui:
+    </p>
+
+    <p><strong>Bank BCA</strong></p>
+    <p>1234567890 a.n Kim Seon-ho</p>
+
+    <hr style="margin:50px 0; width:60%;">
+
+    <h2>Pesan & Doa</h2>
+
+    <input type="text" id="namaPesan" placeholder="Nama Anda"><br><br>
+    <textarea id="isiPesan" placeholder="Tulis pesan dan doa..." rows="4" style="width:80%; border-radius:10px; padding:10px;"></textarea><br><br>
+
+    <button onclick="kirimPesan()">Kirim Pesan</button>
+
+    <div id="daftarPesan" style="margin-top:30px;"></div>
+
+  </div>
+
+  <!-- Musik (pindahkan ke dalam body) -->
+  <audio id="musik" src="assets/sampai-jadi-debu.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

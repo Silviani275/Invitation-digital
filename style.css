@@ -1,0 +1,201 @@
+body {
+  margin: 0;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  background: url("assets/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+.opening {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.nama {
+  font-family: 'Great Vibes', cursive;
+  font-size: 35px;
+  color: #b76e79;
+  margin-bottom: 10px;
+}
+
+.tanggal {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background-color: #b76e79;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #a05563;
+  transform: scale(1.05);
+}
+
+.isi {
+  display: none;
+  padding: 80px 20px;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+
+.foto {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: -1;
+}
+h1, h2, h3, p {
+  color: white;
+}
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 250px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+/* Animasi Opening Keluar */
+.fade-out {
+  animation: fadeOut 1s forwards;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+}
+
+/* Animasi Isi Masuk */
+.fade-in {
+  animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.time-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 20px 25px;
+  border-radius: 20px;
+  width: 100px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.time-box span {
+  font-size: 28px;
+  font-weight: bold;
+  display: block;
+}
+
+.time-box p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+.fade-out {
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+#isi {
+  display: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.opening {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('assets/foto.jpg') center/cover no-repeat;
+  color: white;
+}
+.map-container {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  margin: 20px 0;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+  }
+}
+@keyframes loveFloat {
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
